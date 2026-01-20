@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portofolio</title>
+    <!-- Ini font chines-->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!--Ini untuk panggil css-->
+<link rel="stylesheet" href="index.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://unpkg.com/feather-icons"></script>
+  </head>
+  <body>
+    <nav class="Nav-stick">
+      <div class="navbar" id="Home">
+        
+        <div class="judul">
+          <a href="#">Alvin Portofolio</a>
+        </div>
+        <div class="item" id="nav-menu">
+          <a href="#Home">Home</a>
+          <a href="#aboutme">About me</a>
+          <a href="#skill">Skills</a>
+          <a href="#projects">Project</a>
+          <a href="#contact">Contact us</a>
+          <a href="#porto">Portofolio</a>
+          <a href="https://github.com/Alpin969"><i data-feather="github"></i></a>
+          <a href="https://www.instagram.com/vport.oi"><i data-feather="instagram"></i></a>
+        </div>
+        <div class="icon">
+          
+        </div>
+      </div>
+    </nav>
+    <main>
+      <div class="hero" id="porto">
+        <h1>Alvin <span class="r">Portofolio</span></h1>
+        <p class="p">Frontend Devloper</p>
+        <a href=""></a>
+      </div>
+      
+
+      <div class="container">
+        <div class="gambar">
+          <img src="/aset/zhao lusi.jpg" alt="foto">
+        </div>
+        <div class="about" id="aboutme">
+            <h1>About <span class="w">me</span></h1>
+            <p>Hello it's me <span class="q">Alvin Lie Gunarto</span> <br>I'm a Script Writer
+              On this website I will introduce myself and 
+              show my abilities.</p>
+        </div> 
+      </div>   
+
+        <br>
+        <br>
+        <br>
+        <div class="Skil">
+          <section id="skill">
+            <h1>My Skill</h1>
+            <div class="card_skill">
+              <div class="icon_card">
+                <img src="/aset/css-3 (1).png" alt="css" width="auto" height="200px">
+                <h3>CSS</h3> 
+              </div>
+
+              <div class="icon_card">
+                <img src="/aset/html.png" alt="html" width="auto" height="200px">
+                <h3>Html</h3> 
+              </div>
+
+              <div class="icon_card">
+                <img src="/aset/typescript.png" alt="typescript" width="auto" height="200px">
+                <h3>Type script</h3> 
+              </div>
+
+              <div class="icon_card">
+                <img src="aset/java-script.png" alt="javascript" width="auto" height="200px">
+                <h3>Java Script</h3> 
+              </div>
+              <div class="icon_card">
+                <img src="aset/python.png" alt="python" width="auto" height="200px">
+                <h3>Python</h3> 
+              </div>
+          </section>
+          </div>
+            
+      <br>
+      <br>
+      <br>
+      <div class="desc_card">
+          <!-- <h2>This is my Skill on programing</h2> -->
+      </div>
+      <div>
+        <section id="projects">
+          <h2>My Project</h2>
+          <div class="project-grid">
+              
+              <div class="project-item">
+                  <img src="aset/project.png" alt="Boruto Illustration " class="project-icon">
+                  <h3>Boruto Illustration</h3>
+                  <p>A character illustration project.</p>
+              </div>
+  
+              <div class="project-item">
+                  <img src="aset/Project 2.png" alt="Anti Bullying" class="project-icon">
+                  <h3>Anti Bullying Campaign</h3>
+                  <p>Social awareness campaign design.</p>
+              </div>
+  
+              <div class="project-item">
+                  <img src="aset/project3.png" alt="Project Figma" class="project-icon">
+                  <h3>Alvin Portfolio</h3>
+                  <p>Personal portfolio website design.</p>
+              </div>
+  
+          </div>
+      </section>
+      </div>
+      
+      </div>
+      <br>
+      <br>
+      <br>
+      <div>
+        <h1 class="con" id="contact">Contact us</h1>
+      </div>
+      <br>
+      <div class="imail">
+        <!-- modify this form HTML and place wherever you want your form -->
+        <form
+        action="https://formspree.io/f/xkgaaaap"
+        method="POST"
+      >
+        <label class="kontak">
+          <p>Your Name</p>
+          <input type="text" name="nama" placeholder="Your name" required>
+          <p>Your Email</p>
+          <input type="email" name="email" placeholder="Your Email" required>
+          <p>Your message</p>
+          <textarea name="message" id="msg" name="pesan" cols="20" rows="3" required></textarea>
+
+        </label>
+        <!-- your other form fields go here -->
+        <br><button type="submit" class="send">Kirim</button>
+        </form>
+      </div>
+      <div class="icon">
+        <a href="#"><i data-feather="github"></i></a>
+        <a href="#"><i data-feather="instagram"></i></a>
+      </div>
+      
+    </main>
+    <script>
+      feather.replace();
+
+      function toggleMenu() {
+        const menu = document.getElementById("nav-menu");
+        menu.classList.toggle("mobile");
+      }
+    </script>
+    <script src="script.js"></script>
+  </body>
+</html>
+
